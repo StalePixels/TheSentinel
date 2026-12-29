@@ -8,7 +8,13 @@ You are a robot at the bottom of a landscape, and you cannot walk. The Sentinel 
 
 ## Get the game
 
-Copy `TheSentinel.nex` to a folder on the SD card.
+The game is on SPUN, the Next's package manager: [The Sentinel Enhancer](https://spun.nextbestnetwork.com/catalogue/nnwddz). On a Next with SPUN:
+
+```
+.spun get nnwddz
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/nnwddz/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/the_sentinel](https://www.stalepixels.com/dev/spooge/the_sentinel/).
 
 The first run downloads the original disk image through the Next's WiFi and saves it as `The Sentinel.dsk`, beside the NEX. Later runs need no network. You can also put the file there yourself. It is 78080 bytes. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
