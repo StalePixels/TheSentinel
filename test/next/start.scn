@@ -1,0 +1,17 @@
+# From the menu to the first landscape.
+steps
+limit 60
+wait tiles 30 4 ?? 10
+snap menu
+type 1
+wait tiles 30 7 30 30
+snap title
+type {SPACE}
+wait tiles 0 1 2C 20
+snap number
+type 0{ENTER}
+wait tiles 30 7 30 30
+snap preview
+type {SPACE}
+wait var _clocks_run 01
+snap play

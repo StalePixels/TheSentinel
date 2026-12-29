@@ -1,0 +1,9 @@
+# no original
+# network
+# The program fetches the original from the server, at real speed, and starts.
+steps
+limit 120
+wait tiles 30 4 ?? 10
+snap menu
+type 1
+wait tiles 30 7 30 30

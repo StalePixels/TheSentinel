@@ -1,0 +1,8 @@
+# no original
+# No original on the card, and a WiFi module that does not answer: the start-up says so,
+# and offers to try again.
+mame -rs232_esp null_modem
+steps
+limit 120
+wait tiles 20 21 52 02
+snap nowifi

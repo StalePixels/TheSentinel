@@ -1,0 +1,63 @@
+{
+ "regions": [
+  {
+   "name": "program",
+   "page": 48,
+   "first": "0x6600",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 34560,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 39424,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 44288,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 49152,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 54016,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 58880,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 63744,
+     "length": 4608
+    },
+    {
+     "file": 1,
+     "offset": 68608,
+     "length": 2048
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "program",
+   "region": "program",
+   "page": 53,
+   "pages": 0,
+   "pictures": []
+  }
+ ],
+ "sets": [],
+ "pictures": [],
+ "data": []
+}
